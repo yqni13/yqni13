@@ -1,16 +1,22 @@
-<div style="width: 100%; margin-bottom: 30px;">
+<div style="width: 100%;">
     <img 
-        src="assets/banner.png" 
-        alt="_image_banner" 
-        style="border-style:solid;border-color:darkorchid;border-radius:4px;border-width:3px;"
+        src="assets/theme_transition_hero.gif"
+        alt="_image_banner"
     >
 </div>
 
-<div align="center">
+> [!TIP]
+> ### Interested to see more? Scroll down or visit me: [My Homepage](https://yqni13.com)
 
-# Hey, I'm $\textsf{\color{orchid}{Lukas Varga}}$ [Full-Stack Developer]
 
+
+<br>
+
+<div align="center" style="white-space:nowrap;">
+        <img src="https://streak-stats.vercel.app/?user=yqni13&theme=omni&hide_border=false" alt="_yqni13_GitHub_Streak" style="height:120px;">
 </div>
+
+<br>
 
 <div align="center">
     <img src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white">
@@ -18,14 +24,6 @@
     <img src="https://img.shields.io/badge/Angular-%23DD0031.svg?logo=angular&logoColor=white&scale=2">
     <img src="https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white">
 </div>
-
-<br><br>
-
-<div align="center" style="white-space:nowrap;">
-        <img src="https://streak-stats.vercel.app/?user=yqni13&theme=omni&hide_border=false" alt="_yqni13_GitHub_Streak" style="height:120px;">
-</div>
-
-<br>
 
 <div align="center">
 
@@ -84,8 +82,3 @@
 </div>
 
 [see repository](https://github.com/yqni13/taxi-varga)
-
-<br>
-
-> [!TIP]
-> ### Visit me for more information: [My Homepage](https://yqni13.com)
