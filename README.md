@@ -9,13 +9,6 @@
 > ### Interested to see more? Scroll down or visit me: [My Homepage](https://yqni13.com)
 
 
-
-<br>
-
-<div align="center" style="white-space:nowrap;">
-        <img src="https://streak-stats.vercel.app/?user=yqni13&theme=omni&hide_border=false" alt="_yqni13_GitHub_Streak" style="height:120px;">
-</div>
-
 <br>
 
 <div align="center">
